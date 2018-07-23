@@ -19,3 +19,10 @@ External API: Some of our ideas for external API include using the Google Maps A
 
 
 #### Proposal 3: Cooking Social Media Platform
+Problem: Users need a way to create and share recipes tied to existing social media platforms (Facebook). Existing recipes sites don't leverage social media and allow for a dialogue between the users of the site as well as their larger social network online.
+
+Target Audience: Home cooks who want to engage with cooking digitally and socially. People who need a place to create and store recipes online, as well as to share them.
+
+Solution: We will create a social recipe sharing site that integrates with Facebook. Users can create and find recipes, searchable by ingredients, cuisine, and author. Users can propose modifications and make general comments. Accounts are tied to Facebook accounts to leverage users' existing social networks to make recipe discovery and sharing easier. Admin users can manage all recipes on the site and 'Verified Chefs' can submit featured recipes and comments.
+
+External API: We will use the Facebook API for user authentication and for recipe and friend discovery, as well as sharing features.
