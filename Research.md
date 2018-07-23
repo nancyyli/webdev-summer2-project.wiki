@@ -15,7 +15,17 @@ Admin is able to see a list of all users, including buyers and sellers and posts
 External API: Some of our ideas for external API include using the Google Maps API to calculate the distance between some users based on geolocation or using a third party credit card authentication API to ensure a valid transaction
 
 
-#### Proposal 2: Scheleps - A social media platform where reactions are a currency
+#### Proposal 2: Schleps - A social media platform where reactions are a currency
+**Description:**
+Users will all start off with a base number of Schleps, which are a fixed number of currency they are allowed to allot to posts (e.g description posts, video shares, memes, etc) which they love. This is different from other social sites, as users have to be frugal with how they spend their Schleps and encourages quality posts in order to earn Scheleps. Users with enough Schleps can use them to purchase different rewards (e.g badges, icons) and set a reputation on the site.
+
+**Users:**
+Posters, moderators, admins
+Posters will be regular User's who start off with base Schleps bank to either distribute or collect from other Users. Moderators will be vetted individuals who will have a fixed amount of Schleps each day to distribute to the user base and keep the flow of currency, by moderating posts and distributing to User's. Admin's will have an unlimited amount of Schleps and will be able to resolve any issues that come up.
+
+**APIs:**
+For this, we will use a chatbot greeting API that will welcome new Users to the site and guide them around the site.
+
 
 
 #### Proposal 3: Cooking Social Media Platform
