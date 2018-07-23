@@ -7,11 +7,17 @@ This is a wiki for our Summer 2 2018 Webdev project proposals
 #Michael Smith
 
 #### Proposal 1: Marketplace
+Problem: A lot of young adults and college students are constantly moving around and are in need of quickly selling (or throwing away) their things that they cannot take with them or simply just don't want anymore. Likewise, some of these young adults are also looking for a place to buy inexpensive, second-hand items that they don't want to buy at another ecommerce site such as Amazon.
+
+Solution: Creating a unified place for these people to be able to communicate and benefit each other. A marketplace platform will allow both sellers and potential buyers to purchase or sell items.
+
 Description: A Marketplace website is a platform for buyers and sellers to come together to purchase and sell items. Buyers are able to scroll through a feed of potential items to purchase based on their interests that they inputted in their profile page. Sellers are able to post items to sell. These items include but are not limited to second hand books, furniture and other small items. This creates a unified place for people who want to get rid of things that they no longer need and for people who are looking for unique, inexpensive items that they cannot find on normal ecommerce websites. The target audience is young adults/college students.
+
 Users: Users include seller, buyer, admin
 Sellers will be able to have a profile page with their basic information and description or tags of what they are interested in. They are also able scroll through a feed of posts looking for potential items to purchase
 Buyers will have a profile page with their basic information and posts of what they would they would like to sell. These posts include a photo, description, and the amount the item is sold for
 Admin is able to see a list of all users, including buyers and sellers and posts. They will also be able to perform CRUD functions on these users and posts. 
+
 External API: Some of our ideas for external API include using the Google Maps API to calculate the distance between some users based on geolocation or using a third party credit card authentication API to ensure a valid transaction
 
 
