@@ -36,4 +36,4 @@ Use Case # 2: Authenticated User creates a recipe post
 ## Wireframes
 ![Kooker registration page](https://preview.ibb.co/ndY88o/Screen_Shot_2018_07_29_at_7_25_37_PM.png)
 
-![Kooker registration page](https://ibb.co/h1YmuT)
+![Kooker registration page](https://preview.ibb.co/ckBH18/Screen_Shot_2018_07_29_at_7_23_58_PM.png)
