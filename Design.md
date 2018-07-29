@@ -34,6 +34,6 @@ Use Case # 2: Authenticated User creates a recipe post
    * 5. The recipe will now appear on User's profile page including search result pages if criterias match
 
 ## Wireframes
-![Kooker registration page](https://ibb.co/kEfXZT)
+![Kooker registration page](https://preview.ibb.co/ndY88o/Screen_Shot_2018_07_29_at_7_25_37_PM.png)
 
 ![Kooker registration page](https://ibb.co/h1YmuT)
