@@ -7,6 +7,8 @@ This recipe platform will be integrated with Facebook. Accounts are tied to Face
 ## UML 
 Below are the link(s) to our UML models:
 
+https://github.com/nancyyli/webdev-summer2-project/blob/master/design/data-model.png
+
 ## Tech Stack
 Below is our tech stack which is subject to change:
 React/Redux
