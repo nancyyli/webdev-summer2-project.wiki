@@ -1,10 +1,10 @@
-# ** Cooking Social Media Platform**
+# Cooking Social Media Platform
 
 This is a social media platform designed specifically for home cooks who are passionate about cooking and want to share their experiences and knowledge with others. This platform will provide the option for either authenticated users or guest users to be able to browse through recipes posted by others. Users are able to comment, like or share recipes posted by others. The structure of posts will be tailored to a more recipe-friendly style, instead of the general social media posts. Guest users are able to scroll through a feed of recipes posted by others and comment, like or propose modifications for these recipes. Authenticated users have the same available functionality with the addition of being able to create, store and share recipes. Recipes are searchable by ingredients, cuisine, and author. Admin users can perform CRUD functions on all recipes and users on the site.
 
 This recipe platform will be integrated with Facebook. Accounts are tied to Facebook accounts to leverage users' existing social networks to make recipe discovery and sharing easier. Another potential external API we are considering is Pinterest. We may be integrating with Pinterest for the same reason we are with Facebook, to leverage the interests and posts of existing Pinterest users. 
 
-## ** UML **
+## UML 
 Below are the link(s) to our UML models:
 
 ## Tech Stack
