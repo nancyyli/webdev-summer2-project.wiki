@@ -259,3 +259,81 @@
 	]
 }
 ```
+
+## Update a recipe
+`PUT /api/recipe/:recipeId`
+```
+{
+	"title": "Garlic Butter (new and improved)",
+	"duration": "15 min",
+	"yield": "16 tbsp",
+	"ingredients": [
+		{
+			"ingredientId": 1,
+			"ingredient": "Garlic",
+			"quantity": "4 cloves",
+			"modifier": "minced finely"
+		},
+		{
+			"ingredientId": 9,
+			"ingredient": "Butter",
+			"quantity": "2 sticks",
+			"modifier": "room temperature"
+		}
+	],
+	"steps": [
+		{
+			"text": "Bring the butter up to room temperature"
+		},
+		{
+			"text": "Combine the garlic and butter"
+		},
+		{
+			"text": "Stir until well mixed"
+		}
+	]
+}
+```
+
+### Response
+```
+{
+	"id": 5,
+	"title": "Garlic Butter (new and improved)",
+	"author": {
+		"id": 1,
+		"name": "Michael Smith",
+		"role": "DEFAULT"
+	},
+	"duration": "15 min",
+	"yield": "16 tbsp",
+	"ingredients": [
+		{
+			"ingredientId": 1,
+			"ingredient": "Garlic",
+			"quantity": "4 cloves",
+			"modifier": "minced finely"
+		},
+		{
+			"ingredientId": 9,
+			"ingredient": "Butter",
+			"quantity": "2 sticks",
+			"modifier": "room temperature"
+		}
+	],
+	"steps": [
+		{
+			"text": "Bring the butter up to room temperature",
+			"sortOrder": 0
+		},
+		{
+			"text": "Combine the garlic and butter",
+			"sortOrder": 1
+		},
+		{
+			"text": "Stir until well mixed",
+			"sortOrder": 2
+		}
+	]
+}
+```
