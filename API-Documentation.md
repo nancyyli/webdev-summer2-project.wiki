@@ -337,3 +337,6 @@
 	]
 }
 ```
+
+## Delete a recipe
+`DELETE /api/recipe/:recipeId`
