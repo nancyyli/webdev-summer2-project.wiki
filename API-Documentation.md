@@ -91,3 +91,18 @@
 	}
 ]
 ```
+
+## Create an ingredient
+`POST /api/ingredient`
+```
+{
+	"name": "Thyme"
+}
+```
+### Response
+```
+{
+	"id": 8,
+	"name": "Thyme"
+}
+```
