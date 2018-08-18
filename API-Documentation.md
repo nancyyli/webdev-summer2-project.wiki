@@ -25,3 +25,38 @@
 	"role": "DEFAULT"
 }
 ```
+
+## List the other users followed by a user
+`GET /api/user/:userId/following`
+
+### Response 
+```
+[
+	{
+		"id": 2,
+		"facebookId": 104687157146447,
+		"name": "Jennifer Albhaedhheiii Greenestein",
+		"role": "DEFAULT"
+	},
+        ...
+]
+```
+
+## Follow a user
+`PUT /api/user/me/following/:userId`
+
+## List the followers of a user
+`GET /api/user/:userId/followers`
+
+### Response
+```
+[
+	{
+		"id": 1,
+		"facebookId": 1855502208090029,
+		"name": "Michael Smith",
+		"role": "DEFAULT"
+	},
+        ...
+]
+```
