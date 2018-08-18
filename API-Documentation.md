@@ -106,3 +106,156 @@
 	"name": "Thyme"
 }
 ```
+
+## List all recipes
+`GET /api/recipe`
+
+### Response
+
+```
+[
+	{
+		"id": 1,
+		"title": "Garlic Salt",
+		"author": {
+			"id": 1,
+			"name": "Michael Smith",
+			"role": "DEFAULT"
+		},
+		"duration": "5 min",
+		"yield": "Some salt",
+		"ingredients": [
+			{
+				"ingredientId": 1,
+				"ingredient": "Garlic",
+				"quantity": "2 cloves",
+				"modifier": "minced"
+			}
+		],
+		"steps": [
+			{
+				"text": "Combine the garlic and salt",
+				"sortOrder": 0
+			},
+			{
+				"text": "Store in the fridge",
+				"sortOrder": 1
+			}
+		]
+	},
+        ...
+]
+```
+
+## Get a specific recipe
+`GET /api/recipe/:recipeId`
+
+### Response
+
+```
+{
+	"id": 4,
+	"title": "Garlic Butter",
+	"author": {
+		"id": 1,
+		"name": "Michael Smith",
+		"role": "DEFAULT"
+	},
+	"duration": "10 min",
+	"yield": "8 tbsp",
+	"ingredients": [
+		{
+			"ingredientId": 1,
+			"ingredient": "Garlic",
+			"quantity": "2 cloves",
+			"modifier": "minced"
+		},
+		{
+			"ingredientId": 9,
+			"ingredient": "Butter",
+			"quantity": "1 stick",
+			"modifier": "soft"
+		}
+	],
+	"steps": [
+		{
+			"text": "Combine the garlic and butter",
+			"sortOrder": 0
+		},
+		{
+			"text": "Stir until well mixed",
+			"sortOrder": 1
+		}
+	]
+}
+```
+
+## Create a recipe
+`POST /api/recipe`
+
+```
+{
+	"title": "Garlic Butter",
+	"duration": "10 min",
+	"yield": "8 tbsp",
+	"ingredients": [
+		{
+			"ingredientId": 1,
+			"quantity": "2 cloves",
+			"modifier": "minced"
+		},
+		{
+			"ingredientId": 9,
+			"quantity": "1 stick",
+			"modifier": "soft"
+		}
+	],
+	"steps": [
+		{
+			"text": "Combine the garlic and butter"
+		},
+		{
+			"text": "Stir until well mixed"
+		}
+	]
+}
+```
+
+### Response
+```
+{
+	"id": 4,
+	"title": "Garlic Butter",
+	"author": {
+		"id": 1,
+		"name": "Michael Smith",
+		"role": "DEFAULT"
+	},
+	"duration": "10 min",
+	"yield": "8 tbsp",
+	"ingredients": [
+		{
+			"ingredientId": 1,
+			"ingredient": "Garlic",
+			"quantity": "2 cloves",
+			"modifier": "minced"
+		},
+		{
+			"ingredientId": 9,
+			"ingredient": "Butter",
+			"quantity": "1 stick",
+			"modifier": "soft"
+		}
+	],
+	"steps": [
+		{
+			"text": "Combine the garlic and butter",
+			"sortOrder": 0
+		},
+		{
+			"text": "Stir until well mixed",
+			"sortOrder": 1
+		}
+	]
+}
+```
