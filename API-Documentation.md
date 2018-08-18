@@ -26,6 +26,14 @@
 }
 ```
 
+## Change the authenticated user's role
+`PUT /api/user/me/role`
+```
+{
+    "role": "ADMIN"
+}
+```
+
 ## List the other users followed by a user
 `GET /api/user/:userId/following`
 
