@@ -63,3 +63,31 @@
         ...
 ]
 ```
+
+## Get an ingredient
+`GET /api/ingredient/:ingredientId`
+
+### Response
+```
+{
+	"id": 1,
+	"name": "Garlic"
+}
+```
+
+## Search for ingredients
+`GET /api/ingredient?search=<search term>`
+
+### Response
+```
+[
+	{
+		"id": 6,
+		"name": "Salt"
+	},
+	{
+		"id": 7,
+		"name": "Kosher Salt"
+	}
+]
+```
