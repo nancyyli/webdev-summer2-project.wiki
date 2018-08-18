@@ -45,6 +45,9 @@
 ## Follow a user
 `PUT /api/user/me/following/:userId`
 
+## Unfollow a user
+`DELETE /api/user/me/following/:userId`
+
 ## List the followers of a user
 `GET /api/user/:userId/followers`
 
