@@ -2,7 +2,7 @@
 ### username: charlie
 ### password: charlie
 
-As Charlie, you will be a critic. Once you login you will be redirected to a profile page containing your Profile Pic, the date you joined, your email, and the number of followers you have. 
+As Charlie, you will are a **Critic**. Once you login you will be redirected to a profile page containing your Profile Pic, the date you joined, your email, and the number of followers you have. 
 
 What you can do:
 * Navigate to the 'Friends tab to follow users you find. 
