@@ -1,6 +1,6 @@
-### Kooker User (Default)
-# username: alice
-# password: alice
+# Kooker User (Default)
+### username: alice
+### password: alice
 
 As Alice, you will be a default user. Once you login you will be redirected to a profile page containing your Profile Pic, the date you joined, your email, and the number of followers you have. 
 
