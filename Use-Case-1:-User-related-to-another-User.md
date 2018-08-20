@@ -1,0 +1,1 @@
+If you are logged in as any user, you are able to follow a content creator by clicking the `Follow` button next to their name.
