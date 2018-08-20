@@ -1,0 +1,1 @@
+On the Profile page under the Recipes tab you can view all of the Recipes you've written. Only for Verified Chefs.
