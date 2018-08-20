@@ -1,0 +1,1 @@
+When navigating to a recipe detail through the search on the `Explore` tab, you can click the `MORE` tab to expand a detail page of the recipe.
