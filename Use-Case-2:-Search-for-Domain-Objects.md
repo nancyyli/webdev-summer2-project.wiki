@@ -1,0 +1,1 @@
+You are able to search for Recipes on the `Explore` Tab. You are also able to filter by what kind of recipe you want to search by Recipe Title, Author, and Ingredients.
