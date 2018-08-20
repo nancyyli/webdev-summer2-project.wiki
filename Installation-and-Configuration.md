@@ -12,6 +12,12 @@ Simply open the repo on Terminal and run `npm start`
 
 
 # Server Side
+
+## Database
+The backend expects a MySQL database. The default configuration for the develop profile in the repo expects a user called `cs4550` with password `cs4550`. Tables can be set up by executing the SQL scripts in `src/main/resources/sql` in the backend repo.
+
+## Server
+
 Open on terminal and run a clean install and package:
 * `mvn clean package`
 * `mvn clean install`
@@ -19,15 +25,4 @@ Open on terminal and run a clean install and package:
 Now open and run the Jar file with the necessary profile properties.
 * `java -jar -Dspring.profiles.active=develop target/project-DEVELOP.jar`
 
-# Local DB Setup
-This is the default application.properties profile we have set up:
-* `spring:
-  datasource:
-    url: jdbc:mariadb://localhost:3306/cs4550
-    username: cs4550
-    password: cs4550
-  jpa:
-    hibernate:
-      ddl-auto: none`
-
-On MySQL Workbench set up a local database with the above username, password, host, and db schema.
+**Note:** In order for Facebook login to work, you must provide the Spring configuration properties `facebook.clientId` and `facebook.clientSecret` which are not committed in the repo, because they are the private key to our Facebook app.
